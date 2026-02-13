@@ -1,0 +1,6 @@
+{
+  "Name": "acmeExoHub",
+  "ProjectType": "Library",
+  "Description": "",
+  "MainFile": "NewActivity.xaml"
+}

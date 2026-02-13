@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Work Items",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "NAMSZig5C0uiNq9ePECIFQ",
+  "Reference": "uBt2XZH3XkeKtfSdH7iJCQ/NAMSZig5C0uiNq9ePECIFQ",
+  "ParentRef": "uBt2XZH3XkeKtfSdH7iJCQ/OmrLirgCD0qmIH9sb4jJ9A",
+  "Created": "2026-02-13T16:05:42.2867217Z",
+  "Updated": "2026-02-13T16:05:42.2867217Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
